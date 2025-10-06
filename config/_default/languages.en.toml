@@ -1,0 +1,24 @@
+languageCode = "en"
+languageName = "English"
+languageDirection = "ltr"
+weight = 1
+
+title = "Muhammad Zain Ul Abideen Chand"
+
+[params]
+  dateFormat = "2 January 2006"
+  displayName = "EN"
+  description = "Software Engineering Student | Cybersecurity Enthusiast | CTF Competitor"
+
+[params.author]
+  name = "Muhammad Zain Ul Abideen Chand"
+  image = "img/profile.jpg"
+  headline = "Software Engineer | Cybersecurity | Penetration Testing"
+  bio = "Hi, I am Zain Chand aka realzainchand. I have great passion for cybersecurity, I have participated in CTF events, did courses and some certifications too. I also love people engagement and team collaborations. I have been a part of many communities, planned events, resolved issues by effective communication and team management. I also love riding motorcycles and have travelled to many cities just on my motorcycle."
+  links = [
+    { email = "mailto:hello@zainchand.com" },
+    { link = "https://zainchand.com" },
+    { github = "https://github.com/realzainchand" },
+    { linkedin = "https://linkedin.com/in/realzainchand" },
+    { youtube = "https://youtube.com/@realzainchand" },
+  ]

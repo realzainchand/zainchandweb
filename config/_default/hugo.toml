@@ -1,0 +1,7 @@
+baseURL = 'https://yoursite.pages.dev/'
+languageCode = 'en'
+theme = 'congo'
+title = 'Your Name'
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
