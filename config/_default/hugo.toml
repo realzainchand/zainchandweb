@@ -1,7 +1,8 @@
-baseURL = 'https://yoursite.pages.dev/'
+baseURL = 'https://zainchandweb.pages.dev/'
 languageCode = 'en'
 theme = 'congo'
-title = 'Your Name'
+title = 'Muhammad Zain Ul Abideen Chand'
+
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
